@@ -1,0 +1,17 @@
+body {
+    background: linear-gradient(to bottom right,  #d3c2c2, #e9efee);
+    background-attachment: fixed;
+
+
+}
+@media screen and (max-width: 600px) {
+  .text-center button {
+    width: 80%;
+    margin-top: 10px;
+  }
+}
+img {
+  max-width: 100%;
+  height: auto;
+}
+

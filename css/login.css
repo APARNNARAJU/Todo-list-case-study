@@ -1,0 +1,62 @@
+.card {
+  width: 30rem;
+  max-width: 90%; /* Allow shrinking on small screens */
+  background-color: rgb(230, 235, 235);
+  border-radius: 25px;
+  overflow: hidden;
+  border: 2px solid rgb(255, 255, 255)  !important;
+  box-shadow: 0 8px 20px rgba(86, 116, 112, 0.954);
+  backdrop-filter: blur(10px);
+  margin: 50px auto; /* Center card horizontally */
+  
+}
+
+/* Keep your image style */
+.card img {
+  border-bottom: 3px solid #e1c9a8;
+}
+
+/* Input styles */
+.form-control { 
+  border-radius: 30px;
+  padding-left: 40px; 
+}
+
+.btn-secondary {
+  background: linear-gradient(135deg, #4a90e2, #357abd);
+  border: none;
+  color: white;
+  border-radius: 30px;
+  padding: 10px 25px;
+  transition: all 0.3s ease;
+}
+
+.btn-secondary:hover {
+  background: linear-gradient(135deg, #357abd, #2d5a8e);
+  transform: scale(1.05);
+}
+
+.form-check-label {
+  font-size: 0.95em;
+}
+
+.form-control:focus {
+  box-shadow: 0 0 8px rgba(74, 144, 226, 0.6);
+  border-color: #4a90e2;
+}
+
+/* Center the page content vertically and horizontally */
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+}
+
+/* Remove all your left positioning media queries */
+@media screen and (max-width: 600px) {
+  .card {
+    width: 90%;
+  }
+}
